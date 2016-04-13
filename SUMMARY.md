@@ -2,6 +2,6 @@
 
 * [Introduction](README.md)
 * [First Chapter](chapter1.md)
-* Qtouch Experiment
+* [Qtouch Experiment](qtouch_experiment.md)
 * Build Tools
 

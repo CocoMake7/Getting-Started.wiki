@@ -31,6 +31,8 @@ CocoMake7 is based on a bootloaed to turn it into a virtual USB device. The code
 
 # Making Boards
 
+![CocoAttadu](https://raw.githubusercontent.com/CocoMake7/Getting-Started/master/photos/boards_variants/CocoAttadu.png)
+
 There are many ways to make this board! Just start soldering on a proto-board or design/etch your own circuits.
 We made some PCB designs for manufacturing and smd soldering, aswell as simple one-sided boards to make in the Majority of the world locally. Check the folder of the PCB to download the pdfs.
 

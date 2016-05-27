@@ -15,3 +15,17 @@ Various [PCB-Designs](https://github.com/CocoMake7/PCB-designs_Schematics) can b
 
 (Don't  mention that Micro-USB port)
 ![MrBaladuino SMD USB-Version](https://raw.githubusercontent.com/CocoMake7/Getting-Started/master/photos/boards_variants/microUSB_soldering.jpg)
+
+# BOM
+
+
+BOM:
+* 2 x 68 Ohm Resistor
+* 1 * 1.5 kOhm Resistor
+* 1 * 1 kOhm Resistor
+* 1 * 220 Ohm Resistor
+* 1 * 100 nF Capacitor
+* 2 * 3.3V Zener Diode
+* 1 * Attiny85
+* 1 * USB Connector
+* 2 * LED (different colors)

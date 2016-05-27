@@ -6,7 +6,10 @@ See Home for schematic
 # Design your own DIL board
 ![MrBaladuino ONE DIL-Version](https://raw.githubusercontent.com/CocoMake7/Getting-Started/master/photos/boards_variants/MrBaladuino_DIL-version.jpg)
 
-![MrBaladuino ONE DIL-Version](https://raw.githubusercontent.com/CocoMake7/Getting-Started/master/photos/boards_variants/CocoAttadu.png)
+![MrBaladuino ONE Attadu-Version](https://raw.githubusercontent.com/CocoMake7/Getting-Started/master/photos/boards_variants/CocoAttadu.png)
 
 # Partial SMD version
-![MrBaladuino ONE DIL-Version](https://raw.githubusercontent.com/CocoMake7/Getting-Started/master/photos/boards_variants/CocoMake1-ONE.jpg)
+![MrBaladuino ONE SMD-Version](https://raw.githubusercontent.com/CocoMake7/Getting-Started/master/photos/boards_variants/CocoMake1-ONE.jpg)
+
+(Don't  mention that Micro-USB port)
+![MrBaladuino SMD USB-Version](https://raw.githubusercontent.com/CocoMake7/Getting-Started/master/photos/boards_variants/microUSB_soldering.jpg)

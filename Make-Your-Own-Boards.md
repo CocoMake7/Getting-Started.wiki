@@ -1,4 +1,4 @@
-See Home for schematic
+See [Home for schematics](https://github.com/CocoMake7/Getting-Started/wiki#the-circuit-schematic)
 
 # Mr Bala-Style on Protoboard
 ![MrBaladuino Balastyle](https://raw.githubusercontent.com/CocoMake7/Getting-Started/master/photos/boards_variants/MrBaladuino_BalaStyle.jpg)

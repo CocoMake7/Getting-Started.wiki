@@ -1,5 +1,7 @@
 See [Home for schematics](https://github.com/CocoMake7/Getting-Started/wiki#the-circuit-schematic)
 
+Various [PCB-Designs](https://github.com/CocoMake7/PCB-designs_Schematics) can be made using homebrew photoprocess or toner-transfer.
+
 # Mr Bala-Style on Protoboard
 ![MrBaladuino Balastyle](https://raw.githubusercontent.com/CocoMake7/Getting-Started/master/photos/boards_variants/MrBaladuino_BalaStyle.jpg)
 

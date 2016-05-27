@@ -14,8 +14,6 @@ Add this url to your board manager https://teenyriot.github.io/TeenyRiot/package
 
 ![MrBaladuino ONE Schematic](https://raw.githubusercontent.com/CocoMake7/Getting-Started/master/photos/PCB-Masks%20and%20Schematics/MrBaladuinoONE_Schematic.png)
 
-![Fritzing schematic](https://raw.githubusercontent.com/CocoMake7/Getting-Started/master/photos/PCB-Masks%20and%20Schematics/Selection_942.png)
-
 # The Bootloader
 
 CocoMake7 is based on a bootloaed to turn it into a virtual USB device. The code is originally adapted from [V-USB](https://www.obdev.at/products/vusb/index.html) and later modified for the [babygnusbuino by a.n.y.m.a.](http://wiki.sgmk-ssam.ch/wiki/Babygnusbuino-v2).
@@ -23,7 +21,6 @@ CocoMake7 is based on a bootloaed to turn it into a virtual USB device. The code
 ## Installing the Bootloader
 
 # Attaching a Coconut
-
 
 # Making Boards
 

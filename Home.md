@@ -10,10 +10,6 @@ To install the board check our developer repository: https://github.com/TeenyRio
 
 Add this url to your board manager https://teenyriot.github.io/TeenyRiot/package_teenyriot_index.json
 
-![MrBaladuino ONE using Attiny85](https://raw.githubusercontent.com/CocoMake7/Getting-Started/master/photos/graphics/CocoMakeBeach85.png)
-
-The easy instruction should go to the github wiki
-
 # The Circuit Schematic
 
 ![MrBaladuino ONE Schematic](https://raw.githubusercontent.com/CocoMake7/Getting-Started/master/photos/PCB-Masks%20and%20Schematics/MrBaladuinoONE_Schematic.png)

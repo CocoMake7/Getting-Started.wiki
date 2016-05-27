@@ -26,24 +26,7 @@ CocoMake7 is based on a bootloaed to turn it into a virtual USB device. The code
 
 ![CocoAttadu](https://raw.githubusercontent.com/CocoMake7/Getting-Started/master/photos/boards_variants/CocoAttadu.png)
 
-There are many ways to make this board! Just start soldering on a proto-board or design/etch your own circuits.
-We made some PCB designs for manufacturing and smd soldering, aswell as simple one-sided boards to make in the Majority of the world locally. Check the folder of the PCB to download the pdfs.
+There are many ways to [make this board](https://github.com/CocoMake7/Getting-Started/wiki/Make-Your-Own-Boards)! Just start soldering on a proto-board or design/etch your own circuits.
+We made some PCB designs for manufacturing and smd soldering, aswell as simple one-sided boards to make in the Majority of the world locally. Check the [repository of the PCBs](https://github.com/CocoMake7/PCB-designs_Schematics) to download the pdfs.
 
 ![Evolution of the Coconut](https://raw.githubusercontent.com/CocoMake7/Getting-Started/master/photos/boards_variants/Evolution_of_coconuts.jpg)
-
-BOM:
-* 2 x 68 Ohm Resistor
-* 1 * 1.5 kOhm Resistor
-* 1 * 1 kOhm Resistor
-* 1 * 220 Ohm Resistor
-* 1 * 100 nF Capacitor
-* 2 * 3.3V Zener Diode
-* 1 * Attiny85
-* 1 * USB Connector
-* 2 * LED (different colors)
-
-
-# Re-programming other functionalities (and co-developing new applications)
-
-
-

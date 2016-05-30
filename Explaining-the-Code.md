@@ -8,3 +8,6 @@ For the moment just download [this](https://github.com/CocoMake7/Getting-Started
 
 # Velocity
 This analyzes the change in the sensed cap-value, thus no re-callibration is needed. and you could even get a sensitivity to how fast you hit/touch the pad, aswell as touch and release information. so with only one pad you could trigger different letters to be send via keyboard.
+
+# FIR filtering to reduce AC noise
+we implemented a basic FIR filter to reduce the noise coming from when the laptop is connected to AC. The settings for the filter have to be calculated using the [online tool](http://t-filter.engineerjs.com)

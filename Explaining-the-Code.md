@@ -1,7 +1,10 @@
 Coming soon...
 
 # Touch to Keyboard
-For the moment just download [this](https://github.com/CocoMake7/Getting-Started/raw/master/Code/CocoMake7_ONE_Keyboard.zip)
+For the moment just download [this](https://github.com/CocoMake7/Getting-Started/raw/master/Code/CocoMake7_ONE_Keyboard.zip) or check all the examples [here](https://github.com/CocoMake7/Getting-Started/tree/master/Code)
 
 # Touch to Midi
 [this](https://github.com/CocoMake7/Getting-Started/raw/master/Code/CocoMake7_TouchMIDI_ONE.zip)
+
+# Velocity
+This analyzes the change in the sensed cap-value, thus no re-callibration is needed. and you could even get a sensitivity to how fast you hit/touch the pad, aswell as touch and release information. so with only one pad you could trigger different letters to be send via keyboard.

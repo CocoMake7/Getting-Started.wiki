@@ -12,4 +12,5 @@ This analyzes the change in the sensed cap-value, thus no re-callibration is nee
 # FIR filtering to reduce AC noise
 we implemented a basic FIR filter to reduce the noise coming from when the laptop is connected to AC. The settings for the filter have to be calculated using the [online tool](http://t-filter.engineerjs.com)
 
+# Testing the signals wiht High-Res MIDI
 ![Testing the MIDI data with PD](https://github.com/CocoMake7/Getting-Started/raw/master/photos/graphics/Screenshot_MIDI2PD_velocity.jpg)

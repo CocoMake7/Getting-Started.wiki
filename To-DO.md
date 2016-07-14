@@ -2,6 +2,10 @@
 
 ## To DO:
 
+** organize repo
+* -> Cocomake7Platform for storing platform files
+* -> Cocomake7 for storing packages json and tar gz
+
 **make a .json just for the CocoMake7**
 * -> 2 seconds turbo-bootloader
 * -> pre-compiled code on burn bootloader -> Keyboard ONE - Velocity

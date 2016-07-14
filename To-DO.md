@@ -2,19 +2,19 @@
 
 To DO:
 * make a .json just for the CocoMake7
--> 2 seconds turbo-bootloader
--> pre-compiled code on burn bootloader -> Keyboard ONE - Velocity
--> install other examples, MIDI, Direct sound output (synth?)
+** -> 2 seconds turbo-bootloader
+** -> pre-compiled code on burn bootloader -> Keyboard ONE - Velocity
+**-> install other examples, MIDI, Direct sound output (synth?)
 
 * document example codes comments better, it's kinda ok though
--> basic space-bar press on velocity
--> sound code
+**-> basic space-bar press on velocity
+**-> sound code
 
 * Make boards instructions, also quite ok already
 
 * produce shenzhen/swiss style 100 boards coconut-palm
--> need help from urs
--> decide about DIL/SMD chip and ISP interface
+**-> need help from urs
+**-> decide about DIL/SMD chip and ISP interface
 
 * make entries on hackaday.io and hackster.io
 -> but cross-reference to github

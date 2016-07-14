@@ -1,6 +1,7 @@
 
 
-To DO:
+## To DO:
+
 **make a .json just for the CocoMake7**
 * -> 2 seconds turbo-bootloader
 * -> pre-compiled code on burn bootloader -> Keyboard ONE - Velocity

@@ -2,7 +2,7 @@
 
 ## To DO:
 
-** organize repo
+**organize repo
 * -> Cocomake7Platform for storing platform files
 * -> Cocomake7 for storing packages json and tar gz
 

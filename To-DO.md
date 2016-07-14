@@ -5,7 +5,7 @@
 **make a .json just for the CocoMake7**
 * -> 2 seconds turbo-bootloader
 * -> pre-compiled code on burn bootloader -> Keyboard ONE - Velocity
-* -> install other examples, MIDI, Direct sound output (synth?)
+* -> install other examples, MIDI, Mouse, Direct sound output (synth?)
 
 **document example codes comments better, it's kinda ok though**
 * -> basic space-bar press on velocity

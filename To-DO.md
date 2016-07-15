@@ -28,6 +28,7 @@
 * Center for Alternative Coconuts
 * Lifepatch - citizen initiative in art, science and technology
 * (Art)ScienceBLR - public laboratory at the Srishti Institute of Art, Design and Technology (http://www.attadu.cc/)
+* Swiss Mechatronic Art Society
 * a.n.y.m.a.
 * (Actioncy)
 * (Karkhana)

@@ -24,12 +24,14 @@
 **make entries on hackaday.io and hackster.io**
 * -> but cross-reference to github
 
-**put credits of collaborators and sponsors**
+**put credits of collaborators**
 * Center for Alternative Coconuts
 * Lifepatch - citizen initiative in art, science and technology
-* (Art)ScienceBLR - public laboratory at the Srishti Institute of Art, Design and Technology 
-* http://www.attadu.cc/
-* Karkhana
+* (Art)ScienceBLR - public laboratory at the Srishti Institute of Art, Design and Technology (http://www.attadu.cc/)
+* a.n.y.m.a.
+* (Actioncy)
+* (Karkhana)
+* (dimension+)
 
 **Supported by**
 * Migros Kulturprozent - Werkbeitrag 2015

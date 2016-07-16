@@ -7,8 +7,10 @@
 * -> Cocomake7 for storing packages json and tar gz
 
 **make a .json just for the CocoMake7**
-* -> 2 seconds turbo-bootloader
-* -> pre-compiled code on burn bootloader -> Keyboard ONE - Velocity
+* -> 2 seconds turbo-bootloader DONE
+* -> include the TeenyMidi lib
+* -> remove any other info on mixtapes or teeny everywhere
+* -> pre-compiled code on burn bootloader -> Keyboard ONE - Velocity-space
 * -> install other examples, MIDI, Mouse, Direct sound output (synth?)
 
 **document example codes comments better, it's kinda ok though**

@@ -4,7 +4,7 @@ Welcome to the Getting-Started wiki!
 
 so let's get started!
 
-# Getting-Started (for co-developers)
+# Getting-Started (for normal people)
 
 Copy this into your arduino Preferences -> Additional Board Manager URLs https://cocomake7.github.io/CocoMake7/package_cocomake7_index.json
 

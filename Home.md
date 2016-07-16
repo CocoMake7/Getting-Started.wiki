@@ -6,7 +6,10 @@ so let's get started!
 
 # Getting-Started (for co-developers)
 
-To install the board check our developer repository: https://github.com/TeenyRiot
+Copy this into your arduino Preferences -> Additional Board Manager URLs https://cocomake7.github.io/CocoMake7/package_cocomake7_index.json
+
+## (for co-developers)
+To install the full teeny (formerly known as BabyGnusbuino) board check our developer repository: https://github.com/TeenyRiot
 
 Add this url to your board manager https://teenyriot.github.io/TeenyRiot/package_teenyriot_index.json
 

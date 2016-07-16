@@ -13,6 +13,9 @@
 * -> pre-compiled code on burn bootloader -> Keyboard ONE - Velocity-space
 * -> install other examples, MIDI, Mouse, Direct sound output (synth?)
 
+**how to structure the example codes?
+* should the filter and touch files be in each? or as a library?
+
 **document example codes comments better, it's kinda ok though**
 * -> basic space-bar press on velocity
 * -> sound code

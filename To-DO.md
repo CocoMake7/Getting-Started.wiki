@@ -2,6 +2,8 @@
 
 ## To DO:
 
+** what do you think about trello ? https://trello.com/b/OBb3lHF9/cocomake7 **
+
 **organize repo**
 * -> Cocomake7Platform for storing platform files
 * -> Cocomake7 for storing packages json and tar gz
@@ -42,5 +44,6 @@
 **Supported by**
 * Migros Kulturprozent - Werkbeitrag 2015
 * Srishti Institute of Art, Design and Technology
+
 
 

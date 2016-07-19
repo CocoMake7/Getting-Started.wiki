@@ -36,12 +36,12 @@
 * -> but cross-reference to github
 
 **put credits of collaborators**
-* Center for Alternative Coconuts
-* Lifepatch - citizen initiative in art, science and technology
-* (Art)ScienceBLR - public laboratory at the Srishti Institute of Art, Design and Technology (http://www.attadu.cc/)
-* Swiss Mechatronic Art Society
-* a.n.y.m.a.
-* (Actioncy)
+* Center for Alternative Coconuts | Marc Dusseiller aka dusjagr
+* Lifepatch - citizen initiative in art, science and technology | Budi Prakosa aka Iyok
+* (Art)ScienceBLR - public laboratory at the Srishti Institute of Art, Design and Technology (http://www.attadu.cc/) | 
+* Swiss Mechatronic Art Society | Christoph Stähli, Aurelio Lucchesi
+* a.n.y.m.a. | Michael Egger
+* (Actioncy) | Felix Bänteli
 * (Karkhana)
 * (dimension+)
 

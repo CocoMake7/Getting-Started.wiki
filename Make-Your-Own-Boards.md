@@ -24,6 +24,7 @@ BOM:
 * 1 * 1.5 kOhm Resistor
 * 1 * 1 kOhm Resistor
 * 1 * 220 Ohm Resistor
+* 1 * 10k-50k Resistor between the input and the coconut (on most designs included on board) 
 * 1 * 100 nF Capacitor
 * 2 * 3.3V Zener Diode
 * 1 * Attiny85

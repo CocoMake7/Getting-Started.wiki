@@ -3,6 +3,7 @@
 ## To DO:
 
 **what do you think about trello ? https://trello.com/b/OBb3lHF9/cocomake7**
+not so sure...
 
 **should we establish mailing list?**
 

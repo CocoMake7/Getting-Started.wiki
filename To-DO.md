@@ -2,13 +2,7 @@
 
 ## To DO:
 
-**what do you think about trello ? https://trello.com/b/OBb3lHF9/cocomake7**
-
-not so sure...
-
 **should we establish mailing list?**
-
-
 
 **organize repo**
 * -> Cocomake7Platform for storing platform files
@@ -16,10 +10,11 @@ not so sure...
 
 **make a .json just for the CocoMake7**
 * -> 2 seconds turbo-bootloader DONE
-* -> include the TeenyMidi lib
-* -> remove any other info on mixtapes or teeny everywhere
+* -> include the TeenyMidi lib DONE
+* -> remove any other info on mixtapes or teeny everywhere DONE
 * -> pre-compiled code on burn bootloader -> Keyboard ONE - Velocity-space
-* -> install other examples, MIDI, Mouse, Direct sound output (synth?)
+* -> install other examples, MIDI, Mouse, Direct sound output (synth?) DONE
+* -> rename Teeny* to Coco* DONE
 
 **how to structure the example codes?**
 * should the filter and touch files be in each? or as a library?

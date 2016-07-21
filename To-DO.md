@@ -5,32 +5,32 @@
 **should we establish mailing list?**
 
 **organize repo**
-* -> Cocomake7Platform for storing platform files **DONE**
-* -> Cocomake7 for storing packages json and tar gz **DONE**
+* [x] Cocomake7Platform for storing platform files 
+* [x] Cocomake7 for storing packages json and tar gz 
 
 **make a .json just for the CocoMake7**
-* -> 2 seconds turbo-bootloader **DONE**
-* -> include the TeenyMidi lib **DONE**
-* -> remove any other info on mixtapes or teeny everywhere **DONE**
-* -> pre-compiled code on burn bootloader -> Keyboard ONE - Velocity-space
-* -> install other examples, MIDI, Mouse, Direct sound output (synth?) **DONE**
-* -> rename Teeny* to Coco* **DONE**
+* [x] 2 seconds turbo-bootloader 
+* [x] include the TeenyMidi lib 
+* [x] remove any other info on mixtapes or teeny everywhere 
+* [ ] pre-compiled code on burn bootloader -> Keyboard ONE - Velocity-space
+* [x] install other examples, MIDI, Mouse, Direct sound output (synth?) 
+* [x] rename Teeny* to Coco* 
 
 **how to structure the example codes?**
-* should the filter and touch files be in each? or as a library?
+* [ ] should the filter and touch files be in each? or as a library?
 
 **document example codes comments better, it's kinda ok though**
-* -> basic space-bar press on velocity
-* -> sound code
+* [ ] basic space-bar press on velocity
+* [ ] sound code
 
 **Make boards instructions, also quite ok already**
 
 **produce shenzhen/swiss style 100 boards coconut-palm**
-* -> need help from urs
-* -> decide about DIL/SMD chip and ISP interface
+* [ ] need help from urs
+* [ ] decide about DIL/SMD chip and ISP interface
 
 **make entries on hackaday.io and hackster.io**
-* -> but cross-reference to github
+* [ ] but cross-reference to github
 
 **put credits of collaborators**
 * Center for Alternative Coconuts | Marc Dusseiller aka dusjagr
@@ -45,6 +45,4 @@
 **Supported by**
 * Migros Kulturprozent - Werkbeitrag 2015
 * Srishti Institute of Art, Design and Technology
-
-
 

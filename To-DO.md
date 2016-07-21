@@ -12,7 +12,7 @@
 * [x] 2 seconds turbo-bootloader 
 * [x] include the TeenyMidi lib 
 * [x] remove any other info on mixtapes or teeny everywhere 
-* [ ] pre-compiled code on burn bootloader -> Keyboard ONE - Velocity-space
+* [x] pre-compiled code on burn bootloader -> Keyboard ONE - Velocity-space
 * [x] install other examples, MIDI, Mouse, Direct sound output (synth?) 
 * [x] rename Teeny* to Coco* 
 

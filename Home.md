@@ -8,6 +8,13 @@ so let's get started!
 
 Copy this into your arduino Preferences -> Additional Board Manager URLs https://cocomake7.github.io/CocoMake7/package_cocomake7_index.json
 
+# CocoMake7 USBasp Driver for windows
+
+1. Download [USBasp-win-driver-x86-x64-v3-2.zip](https://github.com/CocoMake7/Getting-Started/files/426289/USBasp-win-driver-x86-x64-v3-2.zip)
+2. Then extract and run InstallDriver.exe
+3. Restart computer
+4. Replug CocoMake7 board
+
 ## (for co-developers)
 To install the full teeny (formerly known as BabyGnusbuino) board check our developer repository: https://github.com/TeenyRiot
 

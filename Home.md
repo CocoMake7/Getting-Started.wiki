@@ -15,6 +15,10 @@ Copy this into your arduino Preferences -> Additional Board Manager URLs https:/
 3. Restart computer
 4. Replug CocoMake7 board
 
+# Common Issues
+It can happen during downloading the board info's and bad internet connection to get an errer "CRC not match"
+Delete the boards through your file-browser. to find the location look in Arduino IDE -> preferences. Go into folder staging -> packages. And delete the cocomake7 boards. Restart Arduino and try to install again. 
+
 ## (for co-developers)
 To install the full teeny (formerly known as BabyGnusbuino) board check our developer repository: https://github.com/TeenyRiot
 

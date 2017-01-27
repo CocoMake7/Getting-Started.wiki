@@ -1,2 +1,2 @@
-![](/assets/screenshot_403.png)
+![](screenshot_403.png)
 
